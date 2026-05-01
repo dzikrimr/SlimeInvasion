@@ -1,0 +1,152 @@
+{
+    "version": 1,
+    "name": "PlayerControls",
+    "maps": [
+        {
+            "name": "Gameplay",
+            "id": "e50c678c-46d9-45d6-9c20-6c0a97c0a65c",
+            "actions": [
+                 {
+                     "name": "Move",
+                     "type": "Value",
+                     "id": "6705034c-7de1-48da-9bad-2e966041a6cb",
+                     "expectedControlType": "Vector2",
+                     "processors": "",
+                     "interactions": "",
+                     "initialStateCheck": true
+                 },
+                 {
+                     "name": "Jump",
+                     "type": "Button",
+                     "id": "5c6fcebf-111e-429f-a262-3ed9f0c5e836",
+                     "expectedControlType": "",
+                     "processors": "",
+                     "interactions": "",
+                     "initialStateCheck": false
+                 },
+                 {
+                     "name": "Shoot",
+                     "type": "Button",
+"id": "a1b2c3d4-e5f6-7890-a1b2-c3d4e5f67890",
+                     "expectedControlType": "",
+                     "processors": "",
+                     "interactions": "",
+                     "initialStateCheck": false
+                 }
+             ],
+            "bindings": [
+                {
+                    "name": "2D Vector",
+                    "id": "0e72e7a4-bed9-465d-ba8d-9548c7863655",
+                    "path": "2DVector",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": true,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "up",
+                    "id": "cc25d676-831f-4c8c-80d6-538bbe3e51b3",
+                    "path": "<Keyboard>/upArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "down",
+                    "id": "1a56ada8-2785-463e-b74f-44db8ee0f249",
+                    "path": "<Keyboard>/downArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "left",
+                    "id": "93cffeb6-41bc-4e12-abb3-2e3d40196026",
+                    "path": "<Keyboard>/leftArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "right",
+                    "id": "4c5d242c-dc16-4e00-908b-3c400431d005",
+                    "path": "<Keyboard>/rightArrow",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": true
+                },
+                {
+                    "name": "",
+                    "id": "c19464d0-d584-4cd2-8071-972ac34f3317",
+                    "path": "<Gamepad>/leftStick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Move",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "643f46f7-5f40-4561-9e0c-71098f8e998c",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Jump",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                 {
+                     "name": "",
+                     "id": "5c2723ba-93d7-46d9-b37e-a002dba61616",
+                     "path": "<Gamepad>/buttonSouth",
+                     "interactions": "",
+                     "processors": "",
+                     "groups": "",
+                     "action": "Jump",
+                     "isComposite": false,
+                     "isPartOfComposite": false
+                 },
+                 {
+                     "name": "F",
+                     "id": "d4e5f6a7-b8c9-d0e1-f2a3-b4c5d6e7f8a9",
+                     "path": "<Keyboard>/f",
+                     "interactions": "",
+                     "processors": "",
+                     "groups": "",
+                     "action": "Shoot",
+                     "isComposite": false,
+                     "isPartOfComposite": false
+                 },
+                 {
+                     "name": "LeftCtrl",
+                     "id": "e5f6a7b8-c9d0-e1f2-a3b4-c5d6e7f8a9b0",
+                     "path": "<Keyboard>/leftCtrl",
+                     "interactions": "",
+                     "processors": "",
+                     "groups": "",
+                     "action": "Shoot",
+                     "isComposite": false,
+                     "isPartOfComposite": false
+                 }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

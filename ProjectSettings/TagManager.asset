@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Spring
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3043497005
+    locked: 0
+  - name: Foreground
+    uniqueID: 3513095803
+    locked: 0
+  - name: Object
+    uniqueID: 2136298583
+    locked: 0
+  - name: Obstacle
+    uniqueID: 26297607
+    locked: 0
+  - name: Actors
+    uniqueID: 2321422509
+    locked: 0
+  m_RenderingLayers:
+  - Default

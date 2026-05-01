@@ -1,0 +1,87 @@
+# =============== #
+# Unity gitignore #
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# Visual Studio
+.vs/
+.vscode/
+.idea/
+.gradle/
+
+# Build files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# User settings
+UserSettings/
+usersettings/
+
+# Asset Store
+**/Assets/AssetStoreTools
+**/assets/assetstoretools
+
+# PlasticSCM
+/Assets/Plugins/PlasticSCM*
+/assets/plugins/PlasticSCM*
+
+# Privacy
+*.private
+*.private.meta
+^*.private.[0-9]+$
+^*.private.[0-9]+.meta$
+
+# Exported
+ExportedObj
+.consulo
+
+# Crash reports
+crashlytics-build.properties
+sysinfo.txt
+*.apk
+
+# Unity3D generated meta files
+*.pidb.meta
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.apk
+*.aab
+*.app
+*.unitypackage
+~UnityDirMonSyncFile~*
+**/Assets/AddressableAssetsData/*/*.bin*
+**/assets/addressableassetsdata/*/*.bin*
+**/Assets/StreamingAssets/aa.meta
+**/assets/streamingassets/*/aa/*
+.DS_Store*
+Thumbs.db
+Desktop.ini
